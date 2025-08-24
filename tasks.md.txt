@@ -1,0 +1,162 @@
+1. Project Setup & Configuration
+Task 1.1: Initialize Next.js Project;
+
+Start: Create a new Next.js project;
+
+End: next.config.js and package.json files are generated;
+
+Task 1.2: Install Tailwind CSS;
+
+Start: Install Tailwind CSS dependencies;
+
+End: tailwind.config.js is created; globals.css is updated with Tailwind directives;
+
+Task 1.3: Configure globals.css;
+
+Start: Open src/app/globals.css;
+
+End: Ensure Tailwind CSS imports are correctly placed;
+
+Task 1.4: Create .env.local File;
+
+Start: Create .env.local in the project root;
+
+End: The file exists and is ready for environment variables;
+
+Task 1.5: Set up Supabase Client (lib/supabase.js);
+
+Start: Create src/lib/supabase.js;
+
+End: Supabase client is initialized with placeholder environment variables;
+
+Task 1.6: Define Database Interaction Functions (lib/database.js);
+
+Start: Create src/lib/database.js;
+
+End: Basic functions (e.g; fetchSchools, addSchool) are outlined but not yet implemented with Supabase logic;
+
+Task 1.7: Create Utility Functions (lib/utils.js);
+
+Start: Create src/lib/utils.js;
+
+End: The file is ready for general utility functions;
+
+2. Core UI Components
+Task 2.1: Create Button.jsx Component;
+
+Start: Create src/components/ui/Button.jsx;
+
+End: A basic, reusable Button component with Tailwind styling is implemented;
+
+Task 2.2: Create LoadingSpinner.jsx Component;
+
+Start: Create src/components/ui/LoadingSpinner.jsx;
+
+End: A simple loading spinner component with Tailwind styling is implemented;
+
+3. Layout Components
+Task 3.1: Create Header.jsx Component;
+
+Start: Create src/components/layout/Header.jsx;
+
+End: A basic header with a placeholder title and navigation link is rendered;
+
+Task 3.2: Create Footer.jsx Component;
+
+Start: Create src/components/layout/Footer.jsx;
+
+End: A simple footer with basic copyright information is rendered;
+
+Task 3.3: Create MainLayout.jsx Component;
+
+Start: Create src/components/layout/MainLayout.jsx;
+
+End: This wrapper component renders the Header; Footer; and children components;
+
+Task 3.4: Implement Root layout.js;
+
+Start: Open src/app/layout.js;
+
+End: The MainLayout component wraps the entire application content;
+
+4. Data Fetching & State Management
+Task 4.1: Create useSchools.js Hook;
+
+Start: Create src/hooks/useSchools.js;
+
+End: The hook is defined to manage fetching and state of school data; initially returns mock data;
+
+Task 4.2: Implement schools API Route;
+
+Start: Create src/app/api/schools/route.js;
+
+End: A Next.js API route is created; it returns a static array of school data;
+
+5. Section Components & Pages
+Task 5.1: Create SchoolBlock.jsx Component;
+
+Start: Create src/components/sections/SchoolBlock.jsx;
+
+End: A component that displays an individual school's name and placeholder image is rendered;
+
+Task 5.2: Create SchoolGallery.jsx Component;
+
+Start: Create src/components/sections/SchoolGallery.jsx;
+
+End: This component fetches data using useSchools and renders multiple SchoolBlock components;
+
+Task 5.3: Create AboutSection.jsx Component;
+
+Start: Create src/components/sections/AboutSection.jsx;
+
+End: A section with placeholder text about the importance of schools is rendered;
+
+Task 5.4: Create DonationSection.jsx Component;
+
+Start: Create src/components/sections/DonationSection.jsx;
+
+End: A section with a placeholder donation button and bank details is rendered;
+
+Task 5.5: Implement Main Landing Page (page.js);
+
+Start: Open src/app/page.js;
+
+End: The page.js file uses AboutSection; DonationSection; and SchoolGallery components to assemble the main landing page;
+
+6. Supabase Integration (Basic CRUD)
+Task 6.1: Connect lib/database.js to Supabase fetchSchools;
+
+Start: Update src/lib/database.js;
+
+End: fetchSchools function correctly queries the Supabase database for school data;
+
+Task 6.2: Integrate Supabase fetchSchools into useSchools.js;
+
+Start: Update src/hooks/useSchools.js;
+
+End: useSchools now fetches real data from Supabase via lib/database.js;
+
+Task 6.3: Implement addSchool in lib/database.js;
+
+Start: Update src/lib/database.js;
+
+End: addSchool function correctly inserts new school data into Supabase;
+
+Task 6.4: Update API Route to Use Supabase (src/app/api/schools/route.js);
+
+Start: Open src/app/api/schools/route.js;
+
+End: The API route now uses lib/database.js to fetch or add schools;
+
+7. Basic Visual Enhancements
+Task 7.1: Add Favicon;
+
+Start: Place favicon.ico in the public/ directory;
+
+End: The favicon is visible in the browser tab;
+
+Task 7.2: Basic Styling for SchoolBlock;
+
+Start: Add Tailwind classes to SchoolBlock.jsx;
+
+End: Each school block has basic styling; including borders and padding

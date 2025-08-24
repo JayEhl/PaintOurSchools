@@ -1,0 +1,39 @@
+/
+├── public/
+│   └── favicon.ico                      // Your website's favicon
+│   └── images/                          // Static images (e.g.; logo)
+├── src/
+│   ├── app/                             // Next.js App Router root
+│   │   ├── layout.js                    // Root layout; wraps all pages (e.g.; Header; Footer)
+│   │   ├── page.js                      // The main landing page content
+│   │   ├── globals.css                  // Global styles; including Tailwind CSS imports
+│   │   └── api/                         // Next.js API routes for server-side logic
+│   │       └── schools/                 // Example API route for schools data
+│   │           └── route.js
+│   ├── components/                      // Reusable UI components
+│   │   ├── ui/                          // Generic; presentational components
+│   │   │   ├── Button.jsx               // Reusable button component
+│   │   │   ├── Carousel.jsx             // Image carousel for school photos
+│   │   │   └── LoadingSpinner.jsx       // Loading indicator
+│   │   ├── layout/                      // Components defining page structure
+│   │   │   ├── Header.jsx               // Navigation bar and donation link
+│   │   │   ├── Footer.jsx               // Website footer
+│   │   │   └── MainLayout.jsx           // Wrapper for common layout elements
+│   │   ├── sections/                    // Larger; page-specific content blocks
+│   │   │   ├── HeroSection.jsx          // Optional hero section
+│   │   │   ├── AboutSection.jsx         // Content about the importance of schools
+│   │   │   ├── DonationSection.jsx      // Donation button and bank details
+│   │   │   ├── SchoolGallery.jsx        // Container for all school blocks
+│   │   │   └── SchoolBlock.jsx          // Displays individual school info and images
+│   ├── lib/                             // Utility files and service configurations
+│   │   ├── supabase.js                  // Supabase client initialization
+│   │   ├── auth.js                      // Functions for user authentication (if needed for admin)
+│   │   ├── database.js                  // Functions for database interactions
+│   │   └── utils.js                     // General utility functions
+│   ├── hooks/                           // Custom React hooks
+│   │   └── useSchools.js                // Hook for fetching and managing school data
+│   └── styles/                          // Custom CSS modules (if not fully using Tailwind)
+├── .env.local                           // Environment variables (Supabase keys)
+├── package.json                         // Project dependencies and scripts
+├── next.config.js                       // Next.js specific configurations
+└── tailwind.config.js                   // Tailwind CSS configuration
